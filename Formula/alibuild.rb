@@ -9,6 +9,7 @@ class Alibuild < Formula
   depends_on "modules"
   depends_on "pigz"
   depends_on "s3cmd"
+  depends_on "container" if MacOS.version >= :tahoe
 
   resource "boto3" do
     url "https://files.pythonhosted.org/packages/58/f3/625dd5a18c17e703f10029e16ccd991802e784b27cc627045f16d60a5d4c/boto3-1.44.3.tar.gz"
