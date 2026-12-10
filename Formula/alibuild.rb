@@ -3,21 +3,21 @@ class Alibuild < Formula
 
   desc "ALICE Build Tool"
   homepage "https://alisw.github.io/alibuild"
-  url "https://files.pythonhosted.org/packages/8c/97/dccb7f9b5b68bdd70ba38e777403d4d7be7cb4f540bedf26d71ed00915bb/alibuild-2.0.7.tar.gz"
-  sha256 "c24ccfc070b4610fe9101f336d9152b1461c960e7eed1c6c4c394d0a77c518a2"
+  url "https://files.pythonhosted.org/packages/cc/ed/a33806e50e148df7a65c9d6b0960401b2dfaae49e0095721326495dfa282/alibuild-2.0.8.tar.gz"
+  sha256 "8fd47e2c12a64a0f6f09b12ad352c26526ff9f24d34a44f38aadd86c1815df29"
   depends_on "libyaml"
   depends_on "modules"
   depends_on "pigz"
   depends_on "s3cmd"
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/32/20/88578d1af4a43f0f7af294b7acc5950659331389b0e80bff675f89672623/boto3-1.44.18.tar.gz"
-    sha256 "232b51762ec4dc19e3d309f06494b5107101fd487aac9a976f7dfab2a2277304"
+    url "https://files.pythonhosted.org/packages/62/28/286ddb4cefaf18c42e8e275211fbd7ee39e17448668e97385aef1cbf1303/boto3-1.44.22.tar.gz"
+    sha256 "935fa4ec62e5dba5dda81175694249275b1c06a978d510de07670051428aff1d"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/02/4c/8b1727b2f2ca0de756e4c5c74093a6cf782658179891087af959737cd252/botocore-1.44.18.tar.gz"
-    sha256 "c78f0a2346b4700d77702530d04c1fed525ef0bb9723218eb8a7cfeae07b6b28"
+    url "https://files.pythonhosted.org/packages/a4/95/831f51a1a74f8142fe02495747a86799d7464e26adff6946746a294552e7/botocore-1.44.22.tar.gz"
+    sha256 "4a453149555deadb4a75ec8f40147f89b1e71c5d8260a66a7f8fd0f81a7fa7b2"
   end
 
   resource "certifi" do
@@ -36,8 +36,8 @@ class Alibuild < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz"
-    sha256 "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"
+    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
+    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
   end
 
   resource "jinja2" do
